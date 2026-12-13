@@ -320,6 +320,23 @@
     "images": []
   },
   {
+    "id": "Lucas_Oil_Stadium",
+    "name": "Lucas Oil Stadium",
+    "lat": 39.7600,
+    "lng": -86.1637,
+    "category": "sports",
+    "league": ["nfl"],
+    "sport": ["football"],
+    "level": "pro",
+    "events": [
+      {
+        "date": "2026-11-29",
+        "description": "New York Giants vs Indianapolis Colts"
+      }
+    ],
+    "images": []
+  },
+  {
     "id": "University_Of_Dayton_Arena",
     "name": "University of Dayton Arena",
     "lat": 39.7359173,
@@ -337,10 +354,15 @@
     "lat": 39.7640434,
     "lng": -86.1555367,
     "category": "sports",
-    "league": ["ncaa_basketball"],
+    "league": ["nba"],
     "sport": ["basketball"],
-    "level": "college",
-    "events": [],
+    "level": "pro",
+    "events": [
+      {
+        "date": "2026-11-27",
+        "description": "Philadelphia 76ers vs Indiana Pacers"
+      }
+    ],
     "images": []
   },
   {
@@ -932,6 +954,23 @@
     "sport": null,
     "level": null,
     "events": [],
+    "images": []
+  },
+  {
+    "id": "Indianapolis_Zoo",
+    "name": "Indianapolis Zoo",
+    "lat": 39.7670,
+    "lng": -86.1801,
+    "category": "zoo",
+    "league": null,
+    "sport": null,
+    "level": null,
+    "events": [
+      {
+        "date": "2026-11-28",
+        "description": "Indianapolis Family Trip"
+      }
+    ],
     "images": []
   },
   {
